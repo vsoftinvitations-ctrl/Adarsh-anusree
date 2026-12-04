@@ -24,8 +24,7 @@ export const W = {
         date: "1 February 2027",
         day: "Monday",
         time: "5:00 PM – 10:00 PM",
-        address: [],
-        map: "https://www.google.com/maps/search/?api=1&query=Nadukkandi+House"
+        address: []
       },
       parents: {
         bride: {

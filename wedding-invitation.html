@@ -36,7 +36,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=Great+Vibes&family=Pinyon+Script&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=Great+Vibes&family=Pinyon+Script&display=swap"
     rel="stylesheet">
   <style>
     @font-face {
@@ -699,10 +699,12 @@
 
     /* date */
     .daynum {
-      font-family: var(--serif);
+      font-family: 'Cinzel', Georgia, serif;
+      font-variant-numeric: lining-nums tabular-nums;
       font-size: clamp(6rem, 30vw, 10rem);
-      line-height: .9;
-      font-weight: 300;
+      line-height: .95;
+      font-weight: 400;
+      letter-spacing: .04em;
       color: var(--ink)
     }
 
@@ -1009,8 +1011,7 @@
         date: "1 February 2027",
         day: "Monday",
         time: "5:00 PM – 10:00 PM",
-        address: [],
-        map: "https://www.google.com/maps/search/?api=1&query=Nadukkandi+House"
+        address: []
       },
       parents: {
         bride: {
@@ -1159,9 +1160,9 @@
   <div class="event-date-badge r">${W.groomReception.day} &bull; ${W.groomReception.date}</div>
   <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Reception Time: ${W.groomReception.time}</div>
   ${W.groomReception.address.length ? `<p class="small r" style="margin-top:10px;font-size:1.05rem;line-height:1.7;color:var(--mute)">${W.groomReception.address.join('<br>')}</p>` : ''}
-  <div style="margin-top:28px" class="r">
+  ${W.groomReception.map ? `<div style="margin-top:28px" class="r">
     <a class="btn" href="${W.groomReception.map}" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a>
-  </div>
+  </div>` : ''}
 </div></section>
 
 <section class="alt"><div class="wrap">

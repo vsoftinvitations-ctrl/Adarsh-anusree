@@ -104,9 +104,9 @@ if (app) {
       <div class="event-date-badge r">${W.groomReception.day} &bull; ${W.groomReception.date}</div>
       <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Reception Time: ${W.groomReception.time}</div>
       ${W.groomReception.address.length ? `<p class="small r" style="margin-top:10px;font-size:1.05rem;line-height:1.7;color:var(--mute)">${W.groomReception.address.join('<br>')}</p>` : ''}
-      <div style="margin-top:28px" class="r">
+      ${W.groomReception.map ? `<div style="margin-top:28px" class="r">
         <a class="btn" href="${W.groomReception.map}" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a>
-      </div>
+      </div>` : ''}
     </div></section>
 
     <section class="alt"><div class="wrap">
