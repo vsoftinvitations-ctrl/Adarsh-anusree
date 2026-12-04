@@ -69,7 +69,7 @@ if (app) {
       <div class="month r">${D.month.toUpperCase()}</div>
       <div class="day r" style="margin-top:10px">${D.day}</div>
       <div class="rule line-x r"></div>
-      <div class="time r">Muhurtham: ${W.ceremony.muhurtham}</div>
+      <div class="time r">Muhurtham: <span class="num-font">${W.ceremony.muhurtham}</span></div>
       ${renderCountdown()}
     </div></section>
 
@@ -78,7 +78,7 @@ if (app) {
       <div class="r">${pin}</div>
       <h2 class="big r">${W.ceremony.venue}</h2>
       <div class="event-date-badge r">${D.day} &bull; ${D.full}</div>
-      <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Muhurtham: ${W.ceremony.muhurtham}</div>
+      <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Muhurtham: <span class="num-font">${W.ceremony.muhurtham}</span></div>
       <p class="small r" style="margin-top:10px;font-size:1.05rem;line-height:1.7;color:var(--mute)">${W.ceremony.address}</p>
       <div style="margin-top:28px" class="r">
         <a class="btn" href="${W.ceremony.map}" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a>
@@ -90,7 +90,7 @@ if (app) {
       <div class="r">${pin}</div>
       <h2 class="big r">${W.reception.venue}</h2>
       <div class="event-date-badge r">${W.reception.day} &bull; ${W.reception.date}</div>
-      <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Reception Time: ${W.reception.time}</div>
+      <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Reception Time: <span class="num-font">${W.reception.time}</span></div>
       ${W.reception.address.length ? `<p class="small r" style="margin-top:10px;font-size:1.05rem;line-height:1.7;color:var(--mute)">${W.reception.address.join('<br>')}</p>` : ''}
       <div style="margin-top:28px" class="r">
         <a class="btn" href="${W.reception.map}" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a>
@@ -102,7 +102,7 @@ if (app) {
       <div class="r">${pin}</div>
       <h2 class="big r">${W.groomReception.venue}</h2>
       <div class="event-date-badge r">${W.groomReception.day} &bull; ${W.groomReception.date}</div>
-      <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Reception Time: ${W.groomReception.time}</div>
+      <div class="time r" style="margin-top:12px;font-size:clamp(1.2rem,4vw,1.5rem);color:var(--gold)">Reception Time: <span class="num-font">${W.groomReception.time}</span></div>
       ${W.groomReception.address.length ? `<p class="small r" style="margin-top:10px;font-size:1.05rem;line-height:1.7;color:var(--mute)">${W.groomReception.address.join('<br>')}</p>` : ''}
       ${W.groomReception.map ? `<div style="margin-top:28px" class="r">
         <a class="btn" href="${W.groomReception.map}" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a>
@@ -139,7 +139,7 @@ if (app) {
 
     <section style="padding-block:clamp(100px,22vw,200px)"><div class="wrap">
       <h2 class="names r" style="font-size:clamp(2.2rem,9vw,3.4rem)">${W.short}</h2>
-      <p class="serif r" style="font-size:1.4rem;letter-spacing:.2em;margin-top:24px">${D.dots}</p>
+      <p class="date-dots r" style="font-size:1.4rem;letter-spacing:.2em;margin-top:24px">${D.dots}</p>
       <div class="rule line-x r"></div>
       <p class="quote r">Together, forever begins here.</p>
       <p class="small r" style="margin-top:28px">With love and blessings</p>
