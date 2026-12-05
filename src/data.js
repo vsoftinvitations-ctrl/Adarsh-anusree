@@ -24,7 +24,9 @@ export const W = {
         date: "1 February 2027",
         day: "Monday",
         time: "5:00 PM – 10:00 PM",
-        address: []
+        address: [
+          "Puthoormadam"
+        ]
       },
       parents: {
         bride: {
